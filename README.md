@@ -37,6 +37,8 @@ Open-source backend + proprietary AI agents. A ServiceTitan alternative.
 ## Project Structure
 
 ```
+beveren_fsm/   - Fork of Beveren FSM (AGPL-3.0) with Kriisko patches
+sandbox/       - Docker Compose dev environment (ERPNext + Beveren FSM)
 src/
   backend/     - ERPNext/Frappe customizations
   frontend/    - React web app + PWA
@@ -46,6 +48,12 @@ docs/          - Architecture, decisions, scope
 scripts/       - Dev tooling, deployment
 config/        - Environment configs
 ```
+
+## Our Fork
+
+We maintain our own fork of Beveren FSM with fixes applied:
+- **Repo**: [ai-money-farm/beveren_fsm](https://github.com/ai-money-farm/beveren_fsm)
+- **Patches**: Fixed `validate()` order in ServiceOrder (totals calculation before money_in_words), None handling in grand_total/base_grand_total
 
 ## License
 
